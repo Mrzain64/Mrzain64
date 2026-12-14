@@ -26,15 +26,15 @@
   <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" height="48" style="vertical-align:top; margin-left: 5px;" />
 </p>
 
-* **Core Logic:** C, C++, and Python.
-* **Database:** MySQL Server.
+* **Core Logic:** C, C++, and Python,React.
+* **Database:** MySQL Server,Mango Db.
 * **CMS & Design:** WordPress, Canva, and Figma.
 
 <br/>
 
 ### 🤝 Connect with Me
 <p align="left">
-  <a href="www.linkedin.com/in/zain-ul-abidin-aa3b49454" target="_blank">
+  <a href="https://www.linkedin.com/in/zain-ul-abidin-aa3b49454/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
