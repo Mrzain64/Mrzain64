@@ -34,7 +34,7 @@
 
 ### 🤝 Connect with Me
 <p align="left">
-  <a href="https://linkedin.com/in/all-zain-2a07312a9" target="_blank">
+  <a href="www.linkedin.com/in/zain-ul-abidin-aa3b49454" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
